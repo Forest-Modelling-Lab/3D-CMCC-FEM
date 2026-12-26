@@ -170,5 +170,7 @@ Cristal I., Dalmonech D., De Caceres M., De Coligny F., Dobor L., Dollinger C., 
 
 35. *"Does higher-resolution climate forcing improve impact model performance?"*, Malle J.T., Reyer C.P.O., Amitai Y., Augustynczik A.L.D., Be'eri-Shlevin Y., Ben-Zur E., Burek P., Chaudhari T., Chang J., Collalti A., Dalmonech D., Dasgupta S., Didovets I., Djahangard M., Dobor L., François L., Gosling S.N., Hattermann F.F., Huang S., Lischke H., Lorimer T., Merganicova K., Minunno F., Nieberg M., Robinson E.J.Z., Schmid M., Smilovic M., Srinet R., Vangi E., Yang X., Yousefpour R., Ayala A.I., Mercado-Bettin D., Quesada-Chacón D., Karger D.N., *Environmental Research Letter*, (in print), https://doi.org/10.1088/1748-9326/aeb279, 2026
 
+36. *"Essential Forest Mitigation Indicators to support management decisions for climate-resilient forest ecosystems"*, Linser S., Amihaesei V., Anand J. S., Baltranaitė E., Barrio Guillo R., Collalti A., Dumitrescu A., Giannetti F., Grieco E., Hapa M., Hemming D., Inácio M., Johannessen M. R., Knutzen F., Lindau A., Littleton E., Marin M., Micu D., Morichetti M., Nazari M., Cheval S., *Environmental and Sustainability Indicators*, https://doi.org/10.1016/j.indic.2026.101695, 2026
+
 see also at: https://www.forest-modelling-lab.com/publications
 
